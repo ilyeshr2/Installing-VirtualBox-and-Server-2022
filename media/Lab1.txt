@@ -1,0 +1,14 @@
+Lab 1 Installing VirtualBox and Server 2022
+
+
+in this lab we will go step by step on how to install and configure Virtualbox, windows server 2022 and windows 11
+
+
+objectives
+we want to imitate a professinal entreprise it infrastructue ideal for practicing administrative tasks and learning server management techniques.
+
+
+Documentation
+To start, we’ll download VirtualBox from the official website at https://www.virtualbox.org/wiki/Downloads. Since I’m using a Windows PC, I will be selecting the version for Windows hosts.
+
+Next, we’ll download Windows Server 2022 from the official Microsoft Evaluation Center at
